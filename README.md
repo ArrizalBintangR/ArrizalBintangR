@@ -74,7 +74,7 @@
 ## Year Progress
 
 <!-- YEAR_PROGRESS_START -->
-- Year progress 2026 { ████████████████████████████__ } 92.88%
+- Year progress 2026 { ████████████████████████████__ } 93.15%
 <!-- YEAR_PROGRESS_END -->
 
 ---
